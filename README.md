@@ -83,6 +83,7 @@ pi
 | Gemini 4 Argon | Completions | Text + Image | 1.0M | 66K | $4.00 | $20.00 |
 | GLM-5.3 | Completions | Text | 1.0M | 131K | $1.40 | $4.40 |
 | GLM-5.3-Flash | Completions | Text + Image | 1.0M | 131K | $0.15 | $0.50 |
+| GLM-5.4 | Completions | Text + Image | 1.0M | 131K | $1.40 | $4.40 |
 | GPT-5.6 Luna | Responses | Text + Image | 1.1M | 128K | $0.20 | $1.20 |
 | GPT-6 Luna | Completions | Text + Image | 1.1M | 128K | $0.10 | $0.50 |
 | Grok 4.7 | Completions | Text + Image | 500K | 500K | $2.00 | $6.00 |
@@ -96,7 +97,8 @@ pi
 | LongCat-2.5 | Completions | Text + Image | 1.0M | 262K | $0.30 | $1.20 |
 | MiMo-V2.6-Flash | Completions | Text + Image | 1.0M | 131K | $0.14 | $0.28 |
 | MiMo-V2.6-Pro | Completions | Text + Image | 1.0M | 131K | $0.43 | $0.87 |
-| MiniMax M3.1 Flash | Completions | Text + Image | 1.0M | 512K | $0.15 | $0.60 |
+| MiniMax M3.1 Flash | Completions | Text + Image | 1.0M | 524K | $0.15 | $0.60 |
+| MiniMax M4 | Completions | Text + Image | 1.0M | 262K | $0.80 | $3.10 |
 | MiniMax-M3 | Anthropic | Text + Image | 1.0M | 131K | $0.30 | $1.20 |
 | Muse Spark 1.2 Contributor | Responses | Text + Image | 1.0M | 131K | $0.10 | $0.20 |
 | Muse Spark 1.3 Contributor | Responses | Text + Image | 1.0M | 131K | $0.10 | $0.20 |
