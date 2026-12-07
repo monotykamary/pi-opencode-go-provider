@@ -90,7 +90,6 @@ pi
 | Hy3 | Completions | Text | 256K | 128K | $0.14 | $0.58 |
 | Hy4 | Completions | Text + Image | 1.0M | 66K | $0.83 | $2.50 |
 | Hy4 flash | Completions | Text + Image | 1.0M | 66K | $0.07 | $0.28 |
-| Hy4 preview | Completions | Text | 1.0M | 66K | $0.83 | $2.50 |
 | Iceman Contributor Free | Completions | Text | 262K | 131K | — | — |
 | Kimi K3 (2x usage) | Completions | Text + Image | 1.0M | 1.0M | $3.00 | $15.00 |
 | Kimi K3.1 Pro | Completions | Text + Image | 1.0M | 1.0M | $2.00 | $10.00 |
