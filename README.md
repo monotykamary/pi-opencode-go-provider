@@ -77,6 +77,7 @@ pi
 | Model | API | Type | Context | Max Tokens | Input Cost | Output Cost |
 |-------|-----|------|---------|------------|------------|-------------|
 | Beam Contributor | Completions | Text | 1.0M | 131K | — | — |
+| Beam Free | Completions | Text | 1.0M | 131K | — | — |
 | Claude Haiku 5.5 | Anthropic | Text + Image | 1.0M | 128K | $0.10 | $0.50 |
 | DeepSeek V4 Pro | Completions | Text | 1.0M | 384K | $0.66 | $1.98 |
 | DeepSeek V4.1 Flash 1017 | Completions | Text + Image | 1.0M | 384K | $0.15 | $0.60 |
@@ -87,13 +88,19 @@ pi
 | GPT-5.6 Luna | Responses | Text + Image | 1.1M | 128K | $0.20 | $1.20 |
 | GPT-6 Luna | Completions | Text + Image | 1.1M | 128K | $0.10 | $0.50 |
 | Grok 4.7 | Completions | Text + Image | 500K | 500K | $2.00 | $6.00 |
+| HungerG Free | Completions | Text + Image | 1.0M | 66K | — | — |
 | Hy3 | Completions | Text | 256K | 128K | $0.14 | $0.58 |
 | Hy4 | Completions | Text + Image | 1.0M | 66K | $0.83 | $2.50 |
 | Hy4 flash | Completions | Text + Image | 1.0M | 66K | $0.07 | $0.28 |
+| Hy4 flash Free | Completions | Text + Image | 1.0M | 66K | — | — |
+| Hy4 preview | Completions | Text | 1.0M | 66K | $0.83 | $2.50 |
 | Iceman Contributor Free | Completions | Text | 262K | 131K | — | — |
+| Kimi K2.7 Code | Completions | Text + Image | 262K | 262K | $0.95 | $4.00 |
 | Kimi K3 (2x usage) | Completions | Text + Image | 1.0M | 1.0M | $3.00 | $15.00 |
 | Kimi K3.1 Pro | Completions | Text + Image | 1.0M | 1.0M | $2.00 | $10.00 |
 | LongCat-2.5 | Completions | Text + Image | 1.0M | 262K | $0.30 | $1.20 |
+| MiMo V2.5 | Completions | Text + Image | 1.0M | 128K | $0.14 | $0.28 |
+| MiMo V2.5 Pro | Completions | Text | 1.0M | 128K | $0.43 | $0.87 |
 | MiMo-V2.6-Flash | Completions | Text + Image | 1.0M | 131K | $0.14 | $0.28 |
 | MiMo-V2.6-Pro | Completions | Text + Image | 1.0M | 131K | $0.43 | $0.87 |
 | MiniMax M3.1 Flash | Completions | Text + Image | 1.0M | 524K | $0.15 | $0.60 |
@@ -106,6 +113,7 @@ pi
 | Qwen3.8 Max | Anthropic | Text + Image | 1.0M | 131K | $2.00 | $6.00 |
 | Qwen4 Max | Anthropic | Text + Image | 1.0M | 262K | $1.50 | $4.50 |
 | Step 5 | Completions | Text + Image | 1.0M | 66K | $1.00 | $2.70 |
+| Step 5 Preview | Completions | Text + Image | 1.0M | 66K | $1.00 | $2.70 |
 | SubQ Savant 1.4 Free | Completions | Text + Image | 4.2M | 4.2M | — | — |
 *Costs are per million tokens. Prices subject to change - check [opencode.ai](https://opencode.ai) for current pricing.*
 

@@ -191,5 +191,33 @@
     "contextWindow": 1048576,
     "maxTokens": 65536,
     "deprecatedAt": "2026-12-07T07:55:45.415Z"
+  },
+  "hy3": {
+    "id": "hy3",
+    "name": "Hy3",
+    "api": "openai-completions",
+    "baseUrl": "https://opencode.ai/zen/go/v1",
+    "reasoning": true,
+    "thinkingLevelMap": {
+      "off": null,
+      "minimal": null,
+      "low": "low",
+      "medium": null,
+      "high": "high",
+      "xhigh": null,
+      "max": null
+    },
+    "input": [
+      "text"
+    ],
+    "cost": {
+      "input": 0.14,
+      "output": 0.58,
+      "cacheRead": 0.035,
+      "cacheWrite": 0
+    },
+    "contextWindow": 256000,
+    "maxTokens": 128000,
+    "deprecatedAt": "2026-12-07T22:21:42.151Z"
   }
 }
