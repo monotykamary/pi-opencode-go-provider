@@ -332,7 +332,7 @@ async function main() {
     // Apply layered overrides for documentation: models.json → patch.json → custom-models.json.
     const patch = loadJson('patch.json');
     const customModels = Array.isArray(loadJson('custom-models.json')) ? loadJson('custom-models.json') : [];
-    updateReadme(buildModels(models, customModels, patch));
+    updateReadme(withDeprecatedForReadme(buildModels(models, customModels, patch)));
 
     console.log('\nDone!');
   } catch (error) {
