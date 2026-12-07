@@ -1,4 +1,4 @@
-// Offline Pi 1.5.0 manifest, lifecycle, catalog and real transport regression.
+// Offline Pi 1.8.0 manifest, lifecycle, catalog and real transport regression.
 import assert from 'node:assert/strict';
 import { mkdtemp, readFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
@@ -18,13 +18,13 @@ try {
   const hostEntry = process.env.PI1_HOST_ENTRY === 'bundle' ? 'dist/bundle/index.js' : 'dist/index.js';
   const sdk = await import(host ? pathToFileURL(join(host, hostEntry)).href : '@earendil-works/pi-coding-agent');
   const { createAgentSession, DefaultResourceLoader, ModelRuntime, SessionManager, SettingsManager, VERSION } = sdk;
-  assert.equal(VERSION, '1.5.0', 'executing host version');
-  assert.equal((await import('@earendil-works/pi-coding-agent')).VERSION, '1.5.0', 'development host version');
+  assert.equal(VERSION, '1.8.0', 'executing host version');
+  assert.equal((await import('@earendil-works/pi-coding-agent')).VERSION, '1.8.0', 'development host version');
   const manifest = JSON.parse(await readFile(join(root, 'package.json'), 'utf8'));
   for (const name of ['@earendil-works/pi-ai', '@earendil-works/pi-agent-core', '@earendil-works/pi-coding-agent', '@earendil-works/pi-tui', 'typebox']) {
     assert.equal(manifest.dependencies?.[name], undefined, `${name}: do not bundle host packages`);
     if (manifest.peerDependencies?.[name] !== undefined) assert.equal(manifest.peerDependencies[name], '*');
-    if (name !== 'typebox' && manifest.devDependencies?.[name]) assert.equal(manifest.devDependencies[name], '1.5.0');
+    if (name !== 'typebox' && manifest.devDependencies?.[name]) assert.equal(manifest.devDependencies[name], '1.8.0');
   }
   const settingsManager = SettingsManager.inMemory({ packages: [root], compaction: { enabled: false }, retry: { enabled: false } });
   const resourceLoader = new DefaultResourceLoader({ cwd: home, agentDir: home, settingsManager,
@@ -61,7 +61,26 @@ try {
       else assert(model.contextWindow > 0);
       if ((model.type ?? 'chat') === 'chat') assert(model.maxTokens > 0);
       assert(model.input.includes('text'));
-      for (const cost of Object.values(model.cost)) assert(Number.isFinite(cost) && cost >= 0);
+      for (const key of ['input', 'output', 'cacheRead', 'cacheWrite']) {
+        const cost = model.cost[key];
+        assert(Number.isFinite(cost) && cost >= 0, `${name}/${model.id}: invalid cost.${key}`);
+      }
+      for (const tier of model.cost.tiers ?? []) {
+        for (const key of ['inputTokensAbove', 'input', 'output', 'cacheRead', 'cacheWrite']) {
+          const cost = tier[key];
+          assert(Number.isFinite(cost) && cost >= 0, `${name}/${model.id}: invalid cost.tiers.${key}`);
+        }
+      }
+    }
+    if (name === 'opencode-go') {
+      const { getAllBuiltinModels } = await import('@earendil-works/pi-ai/providers/all');
+      const nativeNonChat = getAllBuiltinModels(name).filter(m => (m.type ?? 'chat') !== 'chat');
+      assert(nativeNonChat.length > 0, `${name}: expected native non-chat models`);
+      for (const native of nativeNonChat) {
+        assert(models.some(m => m.id === native.id && m.type === native.type), `${name}: missing native ${native.type} ${native.id}`);
+        assert(!modelRuntime.getModels(name).some(m => m.id === native.id), `${name}: non-chat ${native.id} must not appear in chat models`);
+      }
+      assert.equal(typeof modelRuntime.getProvider(name).classify, 'function');
     }
     const chatModels = modelRuntime.getModels(name);
     const model = chatModels.find(m => m.api === 'openai-completions') ?? chatModels[0];

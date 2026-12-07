@@ -30,8 +30,10 @@ import {
   type ExtensionAPI,
   type ExtensionContext,
   type ModelRegistry,
+  type ProviderConfig,
   type ThemeColor,
 } from "@earendil-works/pi-coding-agent";
+import { getAllBuiltinModels } from "@earendil-works/pi-ai/providers/all";
 import { USAGE_WIDGET_KEY, readUsageConfig, writeUsageConfig, type UsageConfig } from "./config.ts";
 import { sanitizeStatusText, truncateToWidth } from "./format.ts";
 import { resolveGlyphSet, resolveWidgetGlyphSet, type GlyphSet } from "./glyphs.ts";
@@ -412,6 +414,32 @@ export function applyOpenCodeSessionHeaders(
   return headers;
 }
 
+// Legacy provider registrations replace all operations in Pi 1.0+. Preserve
+// native image/classifier models (such as Pi 1.8's OpenCode Go decision models)
+// alongside the synced chat catalog.
+export function providerModels(models: JsonModel[]): NonNullable<ProviderConfig["models"]> {
+  const nonChat = getAllBuiltinModels(PROVIDER_ID).filter(model => model.type !== "chat");
+  const nonChatIds = new Set(nonChat.map(model => model.id));
+  return [
+    ...models
+      .filter(model => !nonChatIds.has(model.id))
+      .map(m => ({
+        id: m.id,
+        name: m.name,
+        api: m.api || "openai-completions",
+        baseUrl: m.baseUrl,
+        reasoning: m.reasoning,
+        thinkingLevelMap: m.thinkingLevelMap,
+        input: m.input,
+        cost: m.cost,
+        contextWindow: m.contextWindow ?? 131072,
+        maxTokens: m.maxTokens,
+        compat: m.compat,
+      })),
+    ...nonChat,
+  ];
+}
+
 export default function (pi: ExtensionAPI) {
   const embeddedModels = modelsData as JsonModel[];
   const customModels = customModelsData as JsonModel[];
@@ -425,19 +453,7 @@ export default function (pi: ExtensionAPI) {
     baseUrl: BASE_URL,
     apiKey: "$OPENCODE_API_KEY",
     api: "openai-completions",
-    models: staleModels.map(m => ({
-      id: m.id,
-      name: m.name,
-      api: m.api || "openai-completions",
-      baseUrl: m.baseUrl,
-      reasoning: m.reasoning,
-      thinkingLevelMap: m.thinkingLevelMap,
-      input: m.input,
-      cost: m.cost,
-      contextWindow: m.contextWindow ?? 131072,
-      maxTokens: m.maxTokens,
-      compat: m.compat,
-    })),
+    models: providerModels(staleModels),
   });
 
   // Usage widget (5h / 7d / 30d).
@@ -606,19 +622,7 @@ export default function (pi: ExtensionAPI) {
             baseUrl: BASE_URL,
             apiKey: "$OPENCODE_API_KEY",
             api: "openai-completions",
-            models: buildModels(freshBase, customModels, patches).map(m => ({
-              id: m.id,
-              name: m.name,
-              api: m.api || "openai-completions",
-              baseUrl: m.baseUrl,
-              reasoning: m.reasoning,
-              thinkingLevelMap: m.thinkingLevelMap,
-              input: m.input,
-              cost: m.cost,
-              contextWindow: m.contextWindow ?? 131072,
-              maxTokens: m.maxTokens,
-              compat: m.compat,
-            })),
+            models: providerModels(buildModels(freshBase, customModels, patches)),
           });
         }
       })
