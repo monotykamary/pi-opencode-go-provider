@@ -87,7 +87,6 @@ pi
 | GPT-5.6 Luna | Responses | Text + Image | 1.1M | 128K | $0.20 | $1.20 |
 | GPT-6 Luna | Completions | Text + Image | 1.1M | 128K | $0.10 | $0.50 |
 | Grok 4.7 | Completions | Text + Image | 500K | 500K | $2.00 | $6.00 |
-| Hy3 | Completions | Text | 256K | 128K | $0.14 | $0.58 |
 | Hy4 | Completions | Text + Image | 1.0M | 66K | $0.83 | $2.50 |
 | Hy4 flash | Completions | Text + Image | 1.0M | 66K | $0.07 | $0.28 |
 | Iceman Contributor Free | Completions | Text | 262K | 131K | — | — |
