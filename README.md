@@ -98,6 +98,7 @@ pi
 | MiniMax M3.1 Flash | Completions | Text + Image | 1.0M | 524K | $0.15 | $0.60 |
 | MiniMax M4 | Completions | Text + Image | 1.0M | 262K | $0.80 | $3.10 |
 | MiniMax-M3 | Anthropic | Text + Image | 1.0M | 131K | $0.30 | $1.20 |
+| Muse Ember 1.1 Free | Completions | Text + Image | 1.0M | 270K | — | — |
 | Muse Spark 1.2 Contributor | Responses | Text + Image | 1.0M | 131K | $0.10 | $0.20 |
 | Muse Spark 1.3 Contributor | Responses | Text + Image | 1.0M | 131K | $0.10 | $0.20 |
 | Qwen3.7 Plus | Anthropic | Text + Image | 1.0M | 66K | $0.40 | $1.60 |
