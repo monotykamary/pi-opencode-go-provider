@@ -1,6 +1,6 @@
 {
   "name": "pi-opencode-go-provider",
-  "version": "1.1.85",
+  "version": "1.1.86",
   "description": "Opencode Go provider extension for pi - Fast, efficient GLM, Kimi, and MiniMax models through the opencode.ai API",
   "type": "module",
   "main": "index.ts",
@@ -36,8 +36,8 @@
     "brace-expansion": "5.0.12"
   },
   "devDependencies": {
-    "@earendil-works/pi-ai": "1.8.0",
-    "@earendil-works/pi-coding-agent": "1.8.0",
+    "@earendil-works/pi-ai": "1.9.1",
+    "@earendil-works/pi-coding-agent": "1.9.1",
     "@types/node": "~22.19.0",
     "typescript": "^6.0.3",
     "vitest": "4.1.7"
