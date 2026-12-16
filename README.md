@@ -80,6 +80,7 @@ pi
 | Claude Haiku 5.5 | Anthropic | Text + Image | 1.0M | 128K | $0.10 | $0.50 |
 | DeepSeek V4 Pro | Completions | Text | 1.0M | 384K | $0.66 | $1.98 |
 | DeepSeek V4.1 Flash 1214 | Completions | Text + Image | 1.0M | 384K | $0.15 | $0.60 |
+| DeepSeek V4.1 Flash 1214 Fast | Completions | Text + Image | 1.0M | 384K | $0.30 | $1.20 |
 | Gemini 4 Argon | Completions | Text + Image | 1.0M | 66K | $4.00 | $20.00 |
 | GLM-5.3 | Completions | Text | 1.0M | 131K | $1.40 | $4.40 |
 | GLM-5.3-Flash | Completions | Text + Image | 1.0M | 131K | $0.15 | $0.50 |
@@ -98,7 +99,7 @@ pi
 | MiniMax M3.1 Flash | Completions | Text + Image | 1.0M | 524K | $0.15 | $0.60 |
 | MiniMax M4 | Completions | Text + Image | 1.0M | 262K | $0.80 | $3.10 |
 | MiniMax-M3 | Anthropic | Text + Image | 1.0M | 131K | $0.30 | $1.20 |
-| Muse Ember 1.1 Free | Completions | Text + Image | 1.0M | 270K | — | — |
+| Muse Ember 1.1 | Completions | Text + Image | 1.0M | 270K | $0.07 | $0.35 |
 | Muse Spark 1.2 Contributor | Responses | Text + Image | 1.0M | 131K | $0.10 | $0.20 |
 | Muse Spark 1.3 Contributor | Responses | Text + Image | 1.0M | 131K | $0.10 | $0.20 |
 | Qwen3.7 Plus | Anthropic | Text + Image | 1.0M | 66K | $0.40 | $1.60 |
