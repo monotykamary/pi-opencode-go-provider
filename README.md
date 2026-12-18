@@ -90,7 +90,7 @@ pi
 | Grok 4.7 | Completions | Text + Image | 500K | 500K | $2.00 | $6.00 |
 | Hy4 | Completions | Text + Image | 1.0M | 66K | $0.83 | $2.50 |
 | Hy4 flash | Completions | Text + Image | 1.0M | 66K | $0.07 | $0.28 |
-| Iceman Contributor Free | Completions | Text | 262K | 131K | — | — |
+| Iceman Contributor Free | Completions | Text | 1.0M | 131K | — | — |
 | Kimi K3 (2x usage) | Completions | Text + Image | 1.0M | 1.0M | $3.00 | $15.00 |
 | Kimi K3.1 Pro | Completions | Text + Image | 1.0M | 1.0M | $2.00 | $10.00 |
 | LongCat-2.5 | Completions | Text + Image | 1.0M | 262K | $0.30 | $1.20 |
