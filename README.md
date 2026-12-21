@@ -83,6 +83,7 @@ pi
 | DeepSeek V4.1 Flash 1214 Fast | Completions | Text + Image | 1.0M | 384K | $0.30 | $1.20 |
 | Gemini 4 Argon | Completions | Text + Image | 1.0M | 66K | $4.00 | $20.00 |
 | GLM-5.3 | Completions | Text | 1.0M | 131K | $1.40 | $4.40 |
+| GLM-5.3 Fast | Completions | Text | 1.0M | 131K | $2.80 | $8.80 |
 | GLM-5.3-Flash | Completions | Text + Image | 1.0M | 131K | $0.15 | $0.50 |
 | GLM-5.4 | Completions | Text + Image | 1.0M | 131K | $1.40 | $4.40 |
 | GPT-5.6 Luna | Responses | Text + Image | 1.1M | 128K | $0.20 | $1.20 |
@@ -93,6 +94,7 @@ pi
 | Iceman Contributor Free | Completions | Text | 1.0M | 131K | — | — |
 | Kimi K3 (2x usage) | Completions | Text + Image | 1.0M | 1.0M | $3.00 | $15.00 |
 | Kimi K3.1 Pro | Completions | Text + Image | 1.0M | 1.0M | $2.00 | $10.00 |
+| Kimi K3.1 Pro Fast | Completions | Text + Image | 1.0M | 1.0M | $4.00 | $20.00 |
 | LongCat-2.5 | Completions | Text + Image | 1.0M | 262K | $0.30 | $1.20 |
 | MiMo-V2.6-Flash | Completions | Text + Image | 1.0M | 131K | $0.14 | $0.28 |
 | MiMo-V2.6-Pro | Completions | Text + Image | 1.0M | 131K | $0.43 | $0.87 |
