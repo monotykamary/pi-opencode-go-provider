@@ -95,6 +95,7 @@ pi
 | Kimi K3 (2x usage) | Completions | Text + Image | 1.0M | 1.0M | $3.00 | $15.00 |
 | Kimi K3.1 Pro | Completions | Text + Image | 1.0M | 1.0M | $2.00 | $10.00 |
 | Kimi K3.1 Pro Fast | Completions | Text + Image | 1.0M | 1.0M | $4.00 | $20.00 |
+| Kimi K3.2 Flash | Completions | Text + Image | 1.0M | 1.0M | $0.30 | $1.20 |
 | LongCat-2.5 | Completions | Text + Image | 1.0M | 262K | $0.30 | $1.20 |
 | MiMo-V2.6-Flash | Completions | Text + Image | 1.0M | 131K | $0.14 | $0.28 |
 | MiMo-V2.6-Pro | Completions | Text + Image | 1.0M | 131K | $0.43 | $0.87 |
